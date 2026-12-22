@@ -1,0 +1,16 @@
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Generated datasets
+*.lhe
+*.lhe.gz
+ttbar_features_lo.csv
+
+# Local configuration and credentials
+.env
+.vscode/
